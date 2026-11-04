@@ -1,2 +1,2 @@
 tea      2
-coffee   3
+coffee   5
